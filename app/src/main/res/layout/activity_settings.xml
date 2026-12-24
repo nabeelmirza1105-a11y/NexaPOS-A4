@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/nexa_background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView style="@style/Text.Nexa.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/set_title" />
+        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="4dp" android:text="@string/set_shop" />
+        <EditText android:id="@+id/etShop" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords" />
+        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="4dp" android:text="@string/set_currency" />
+        <Spinner android:id="@+id/spCurrency" style="@style/Widget.Nexa.Spinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:entries="@array/currencies" />
+        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="4dp" android:text="@string/set_low" />
+        <EditText android:id="@+id/etLow" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="4dp" android:text="@string/set_discount" />
+        <EditText android:id="@+id/etDiscount" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="4dp" android:text="@string/set_receipt" />
+        <RadioGroup android:id="@+id/rgReceipt" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbPrint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16dp" android:text="@string/set_print" />
+            <RadioButton android:id="@+id/rbShare" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16dp" android:text="@string/set_share" />
+            <RadioButton android:id="@+id/rbNone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16dp" android:text="@string/set_none" />
+        </RadioGroup>
+        <CheckBox android:id="@+id/cbTax" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/set_tax" />
+        <Button android:id="@+id/btnSave" style="@style/Widget.Nexa.Action" android:layout_width="match_parent" android:layout_marginTop="18dp" android:text="@string/set_save" />
+        <Button android:id="@+id/btnBack" style="@style/Widget.Nexa.Secondary" android:layout_width="match_parent" android:layout_marginTop="8dp" android:text="@string/button_back" />
+    </LinearLayout>
+</ScrollView>

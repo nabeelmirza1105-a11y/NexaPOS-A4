@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/nexa_background">
+    <WebView android:id="@+id/webHelp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+    <Button android:id="@+id/btnBack" style="@style/Widget.Nexa.Secondary" android:layout_width="match_parent" android:layout_margin="12dp" android:text="@string/button_back" />
+</LinearLayout>

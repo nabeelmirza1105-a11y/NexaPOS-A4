@@ -1,0 +1,83 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Pen",
+            "category": "Stationery",
+            "sale_price": 50,
+            "purchase_price": 30,
+            "quantity": 105,
+            "taxable": false
+        },
+        {
+            "id": 2,
+            "name": "Notebook",
+            "category": "Stationery",
+            "sale_price": 59,
+            "purchase_price": 500,
+            "quantity": 250,
+            "taxable": false
+        }
+    ],
+    "customers": [
+        {
+            "id": 1,
+            "name": "Nabeel Mirza",
+            "phone": "+923295081618",
+            "address": "Islamabad",
+            "type": "Retail"
+        }
+    ],
+    "sales": [
+        {
+            "id": 1,
+            "product_name": "Pen",
+            "customer_name": "Nabeel Mirza",
+            "quantity": 10,
+            "price": 50,
+            "discount": 10,
+            "total": 450,
+            "payment_method": "Cash",
+            "date_time": "2026-12-08 10:00:49"
+        },
+        {
+            "id": 2,
+            "product_name": "Pen",
+            "customer_name": "Nabeel Mirza",
+            "quantity": 5,
+            "price": 50,
+            "discount": 10,
+            "total": 225,
+            "payment_method": "Cash",
+            "date_time": "2026-12-24 12:24:49"
+        }
+    ],
+    "purchases": [
+        {
+            "id": 1,
+            "product_name": "Pen",
+            "quantity": 20,
+            "price": 30,
+            "total": 600,
+            "payment_status": "Paid",
+            "date_time": "2026-12-08 10:02:14"
+        }
+    ],
+    "branches": [
+        {
+            "name": "F-10 Branch",
+            "latitude": 33.6953,
+            "longitude": 73.0123
+        },
+        {
+            "name": "G-9 Branch",
+            "latitude": 33.689,
+            "longitude": 73.033
+        },
+        {
+            "name": "Saddar Branch",
+            "latitude": 33.5973,
+            "longitude": 73.0479
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_login" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:padding="24dp">
+        <ImageView android:id="@+id/ivLogo" android:layout_width="84dp" android:layout_height="84dp"
+            android:padding="20dp" android:background="@drawable/bg_login_button"
+            android:src="@drawable/ic_nexa_mark" android:contentDescription="@string/brand_name" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/brand_name"
+            android:textColor="#FFFFFF" android:textSize="34sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/login_title" android:textColor="#D4AF37"
+            android:textSize="13sp" android:letterSpacing="0.3" />
+        <LinearLayout android:id="@+id/card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+            android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_login_glass">
+            <EditText android:id="@+id/etUsername" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_login_field" android:paddingStart="18dp" android:paddingEnd="18dp" android:textColor="#FFFFFF" android:textColorHint="#99FFFFFF" android:singleLine="true" android:hint="@string/login_username" android:inputType="text" />
+            <EditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_login_field" android:paddingStart="18dp" android:paddingEnd="18dp" android:textColor="#FFFFFF" android:textColorHint="#99FFFFFF" android:singleLine="true" android:layout_marginTop="14dp"
+                android:hint="@string/login_password" android:inputType="textPassword" />
+            <TextView android:id="@+id/tvShow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:padding="8dp"
+                android:text="@string/login_show" android:textColor="#D4AF37" />
+            <CheckBox android:id="@+id/cbRemember" android:layout_width="wrap_content" android:layout_height="wrap_content" android:buttonTint="#D4AF37"
+                android:text="@string/login_remember" android:textColor="#FFFFFF" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal">
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnLogin"
+                    android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="2"
+                    android:layout_marginEnd="10dp" android:background="@drawable/bg_login_button"
+                    android:text="@string/login_button" android:textColor="#0B0B0D" android:textStyle="bold" />
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnClear"
+                    android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1"
+                    android:background="@drawable/bg_login_outline"
+                    android:text="@string/button_clear" android:textColor="#FFFFFF" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/tvContact" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="20dp"
+            android:text="@string/login_contact" android:textColor="#F0D77A" />
+    </LinearLayout>
+</ScrollView>

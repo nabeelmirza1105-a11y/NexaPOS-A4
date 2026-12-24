@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/nexa_background" android:orientation="vertical">
+<androidx.fragment.app.FragmentContainerView android:id="@+id/shopHeader" android:name="com.example.nexapos.ShopHeaderFragment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12dp" android:paddingEnd="12dp">
+        <Button android:id="@+id/btnSales" style="@style/Widget.Nexa.Action" android:layout_width="0dp" android:layout_weight="1" android:layout_margin="3dp" android:paddingStart="2dp" android:paddingEnd="2dp" android:text="@string/rpt_sales" />
+        <Button android:id="@+id/btnPurchases" style="@style/Widget.Nexa.Action" android:layout_width="0dp" android:layout_weight="1" android:layout_margin="3dp" android:paddingStart="2dp" android:paddingEnd="2dp" android:text="@string/rpt_purchase" />
+        <Button android:id="@+id/btnStock" style="@style/Widget.Nexa.Action" android:layout_width="0dp" android:layout_weight="1" android:layout_margin="3dp" android:paddingStart="2dp" android:paddingEnd="2dp" android:text="@string/rpt_stock" />
+    </LinearLayout>
+    <Button android:id="@+id/btnSort" style="@style/Widget.Nexa.Secondary" android:layout_width="wrap_content" android:layout_gravity="end" android:layout_marginEnd="16dp" android:text="@string/rpt_sort" />
+    <FrameLayout android:id="@+id/reportContainer" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:paddingStart="16dp" android:paddingEnd="16dp" />
+    <Button android:id="@+id/btnBack" style="@style/Widget.Nexa.Secondary" android:layout_width="match_parent" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="8dp" android:text="@string/button_back" />
+</LinearLayout>
